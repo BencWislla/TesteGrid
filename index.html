@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <title>Layout Simples</title>
+</head>
+
+<body style="height: 100vh">
+  <div style="height: 100%">
+    <header style="background-color: rgb(132, 132, 24)" class="container-fluid">
+      <div class="row align-items-center">
+        <div class="col d-none d-md-block">
+          <img src="menu_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" alt="icon" />
+        </div>
+        <div class="col">
+          <h1>Meu Header</h1>
+        </div>
+        <nav class="col row column-gap-2">
+          <a href="home" class="col-3">Home</a>
+          <a href="contato" class="col-3">Contato</a>
+        </nav>
+      </div>
+    </header>
+    <main style="background-color: beige; height: 100%;" class="container-fluid">
+      <section class="row gap-0 row-gap-2 column-gap-4 d-none d-md-flex" style="border: red solid 1px;">
+        <div class="col-3 col-md-6" style="background-color: rgb(235, 57, 57)">Div 1</div>
+        <div class="col" style="background-color: rgb(56, 162, 30)">Div 2</div>
+        <div class="col" style="background-color: rgb(192, 190, 190)">Div 3</div>
+      </section>
+    </main>
+    <footer style="background-color: rgb(117, 5, 215); bottom: 0; position: fixed" class="container-fluid">
+      <div>
+        <p>Meu Footer</p>
+      </div>
+    </footer>
+  </div>
+</body>
+
+</html>
